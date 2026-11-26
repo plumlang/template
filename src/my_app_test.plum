@@ -1,0 +1,6 @@
+seed ./my_app
+
+branch test_greet() {
+    plant text = my_app.greet("Plum")
+    assert(text == "Hello, Plum!", "got {text}")
+}

@@ -1,0 +1,4 @@
+## The program: `plum run .` runs this file.
+seed ./my_app
+
+drop(my_app.greet("world"))

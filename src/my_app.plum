@@ -1,0 +1,4 @@
+## my-app: what `seed my_app` gives a project that depends on this package.
+
+## A greeting for `who`.
+branch greet(who: str) -> str => "Hello, {who}!"

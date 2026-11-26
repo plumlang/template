@@ -1,0 +1,9 @@
+[package]
+name = "my-app"
+version = "0.1.0"
+entry = "src/main.plum"
+lib = "src/my_app.plum"
+description = "A Plumlang project"
+plum = ">=2.2"
+
+[dependencies]
